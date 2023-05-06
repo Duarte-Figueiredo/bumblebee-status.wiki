@@ -1,4 +1,3 @@
-# issue nº 1 todoist
 https://github.com/tobi-wan-kenobi/bumblebee-status/pull/967
 
 ## Issue Description and Requirements
