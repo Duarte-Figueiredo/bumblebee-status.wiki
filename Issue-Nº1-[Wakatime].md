@@ -1,7 +1,7 @@
 https://github.com/tobi-wan-kenobi/bumblebee-status/pull/966
 
 ## Issue Description and Requirements
-There was a opportunity to implement a 3rd party interface with the time tracker app Wakatime. The way the integration works is by showing how many hours the users has worked in a configurable time range.
+There was an opportunity to implement a 3rd party interface with the time tracker app Wakatime. The integration works by showing how many hours the users have worked in a configurable time range.
 
 Add-on UI:<br>
 ![image](https://user-images.githubusercontent.com/10255504/236619264-d0d7f3d9-a26d-4750-a93c-ff809ceaf182.png)
