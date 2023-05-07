@@ -1,7 +1,7 @@
 https://github.com/tobi-wan-kenobi/bumblebee-status/pull/967
 
 ## Issue Description and Requirements
-There was a opportunity to implement a 3rd party interface with the reminder app todoist. The way the integration works is by showing how many actions the user has pending.
+There was an opportunity to implement a 3rd party interface with the reminder app todoist. The way the integration works is by showing how many actions the user has pending.
 
 Purposed add-on: <br>
 ![image](https://user-images.githubusercontent.com/10255504/236619101-9c77272c-81af-44d5-9140-095ff305f537.png)
